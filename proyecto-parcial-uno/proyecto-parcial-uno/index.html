@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonitorZone - Catálogo de Monitores Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="dark-theme">
+    <header class="header-principal">
+        <nav class="navegacion-principal">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-texto">Monitor<span class="logo-resaltado">Zone</span></span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    <li><a href="productos.html">Monitores</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-contenido">
+                <span class="hero-badge">Tecnología de Vanguardia</span>
+                <h1>Eleva tu Experiencia Visual</h1>
+                <p>Encuentra la pantalla perfecta para tu setup y experimenta la máxima fluidez, precisión de color y rendimiento.</p>
+                <div class="hero-acciones">
+                    <a href="productos.html" class="btn-principal">Explorar Catálogo</a>
+                    <a href="#destacados" class="btn-secundario">Ver Destacados</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="destacados" class="seccion-destacados">
+            <div class="seccion-header">
+                <h2>Monitores Destacados</h2>
+                <p>Nuestra selección de pantallas premium para gaming, productividad y diseño creativo.</p>
+            </div>
+            
+            <div class="contenedor-grid">
+                <article class="tarjeta-monitor">
+                    <div class="badge-tag gaming">Gaming</div>
+                    <div class="monitor-imagen-wrapper">
+                        <svg class="monitor-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="10" width="180" height="90" rx="6" fill="#1e293b" stroke="#6366f1" stroke-width="3"/>
+                            <rect x="15" y="15" width="170" height="80" rx="3" fill="#0f172a"/>
+                            <path d="M15 15 L120 15 L15 95 Z" fill="white" opacity="0.03"/>
+                            <path d="M85 100 L115 100 L125 115 L75 115 Z" fill="#475569"/>
+                            <rect x="95" y="100" width="10" height="10" fill="#334155"/>
+                        </svg>
+                    </div>
+                    <div class="monitor-info">
+                        <h3>AOC Gaming Master 34"</h3>
+                        <p class="categoria">Curvo UltraWide • 144Hz</p>
+                        <ul class="especificaciones">
+                            <li><strong>Resolución:</strong> 3440 x 1440</li>
+                            <li><strong>Panel:</strong> VA - Curvatura 1500R</li>
+                            <li><strong>Tiempo Resp:</strong> 1ms MPRT</li>
+                        </ul>
+                        <div class="detalles-ocultos">
+                            <p>Garantía de 3 años. Envío gratis a todo el país. Soporte para montaje VESA 100x100.</p>
+                        </div>
+                        <div class="compra-area">
+                            <span class="precio">$449.99</span>
+                            <button class="boton btn-detalles">Ver detalles</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-monitor">
+                    <div class="badge-tag diseno">Diseño</div>
+                    <div class="monitor-imagen-wrapper">
+                        <svg class="monitor-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="15" y="10" width="170" height="90" rx="4" fill="#27272a" stroke="#d4d4d8" stroke-width="2"/>
+                            <rect x="18" y="13" width="164" height="84" rx="2" fill="#18181b"/>
+                            <path d="M18 13 L100 13 L18 97 Z" fill="white" opacity="0.04"/>
+                            <path d="M80 100 L120 100 L125 115 L75 115 Z" fill="#71717a"/>
+                            <rect x="96" y="100" width="8" height="8" fill="#52525b"/>
+                        </svg>
+                    </div>
+                    <div class="monitor-info">
+                        <h3>Dell Creator Ultra 27"</h3>
+                        <p class="categoria">Productividad • 4K</p>
+                        <ul class="especificaciones">
+                            <li><strong>Resolución:</strong> 3840 x 2160</li>
+                            <li><strong>Panel:</strong> IPS - 100% sRGB</li>
+                            <li><strong>Conectividad:</strong> USB-C (90W)</li>
+                        </ul>
+                        <div class="detalles-ocultos">
+                            <p>Calibrado de fábrica Delta E &lt; 2. Incluye cable USB-C de alta velocidad y base ajustable.</p>
+                        </div>
+                        <div class="compra-area">
+                            <span class="precio">$529.00</span>
+                            <button class="boton btn-detalles">Ver detalles</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-monitor">
+                    <div class="badge-tag premium">Premium</div>
+                    <div class="monitor-imagen-wrapper">
+                        <svg class="monitor-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 15 Q100 10 190 15 L190 90 Q100 85 10 90 Z" fill="#18181b" stroke="#f43f5e" stroke-width="1.5"/>
+                            <path d="M13 18 Q100 13 187 18 L187 87 Q100 82 13 87 Z" fill="#030712"/>
+                            <path d="M13 18 Q100 13 100 18 L13 87 Z" fill="white" opacity="0.02"/>
+                            <rect x="97" y="87" width="6" height="15" fill="#3f3f46"/>
+                            <path d="M70 112 L100 100 L130 112" stroke="#4b5563" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="monitor-info">
+                        <h3>LG UltraGear OLED 27"</h3>
+                        <p class="categoria">Gaming Extremo • 240Hz</p>
+                        <ul class="especificaciones">
+                            <li><strong>Resolución:</strong> 2560 x 1440</li>
+                            <li><strong>Panel:</strong> OLED - 0.03ms GtG</li>
+                            <li><strong>Tecnología:</strong> G-Sync & FreeSync</li>
+                        </ul>
+                        <div class="detalles-ocultos">
+                            <p>Pantalla antirreflejos de última generación. Iluminación RGB trasera sincronizable. Frecuencia de actualización extrema.</p>
+                        </div>
+                        <div class="compra-area">
+                            <span class="precio">$899.00</span>
+                            <button class="boton btn-detalles">Ver detalles</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>Proyecto - Universidad de Guayaquil</p>
+    </footer>
+
+    <script src="src/js/script.js"></script>
+</body>
+</html>
