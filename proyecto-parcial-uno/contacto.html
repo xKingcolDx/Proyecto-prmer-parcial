@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - MonitorZone</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="header-principal">
+        <nav class="navegacion-principal">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-texto">Monitor<span class="logo-resaltado">Zone</span></span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Pincipal</a></li>
+                    <li><a href="productos.html">Monitores</a></li>
+                    <li><a href="contacto.html" class="activo">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+    <div class="titulo-pagina">
+        <h2>Contáctanos</h2>
+        <p>¿Tienes alguna duda o consulta? Llena el formulario y te responderemos pronto.</p>
+    </div>
+    <section class="seccion-contacto">
+        <form id="formulario-contacto" class="formulario">
+            <div class="campo-grupo">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Juanito Alcachofa">
+            </div>
+            <div class="campo-grupo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="Ej: juan@correo.com">
+            </div>
+            <div class="campo-grupo">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto" placeholder="Ej: Consulta sobre un producto">
+            </div>
+            <div class="campo-grupo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+            <button type="submit" class="boton btn-enviar">Enviar mensaje</button>
+        </form>
+    </section>
+    </main>
+    <footer class="pie-pagina">
+        <p>Proyecto - Universidad de Guayaquil</p>
+    </footer>
+    <script src="src/js/script.js"></script>
+</body>
+</html>
